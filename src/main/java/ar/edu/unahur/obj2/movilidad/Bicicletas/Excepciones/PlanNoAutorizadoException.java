@@ -1,8 +1,8 @@
-package ar.edu.unahur.obj2.movilidad.Bicicletas.Usuario;
+package ar.edu.unahur.obj2.movilidad.Bicicletas.Excepciones;
 
-/**
- * PlanNoAutorizadoException
- */
-public class PlanNoAutorizadoException {
 
+public class PlanNoAutorizadoException extends RuntimeException {
+    public PlanNoAutorizadoException(String message) {
+        super(message);
+    }
 }

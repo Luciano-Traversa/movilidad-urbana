@@ -25,7 +25,7 @@ public class Usuario {
         this.plan = nuevo;
     }
 
-    public double aplicarDescuentoDelPlan(double importeBase) {
+    public double aplicarDescuentoDelPlan(Double importeBase) {
         return plan.aplicarDescuento(importeBase);
     }
 

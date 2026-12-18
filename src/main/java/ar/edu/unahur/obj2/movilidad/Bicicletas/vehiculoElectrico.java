@@ -3,7 +3,7 @@ package ar.edu.unahur.obj2.movilidad.Bicicletas;
 import ar.edu.unahur.obj2.movilidad.Bicicletas.Excepciones.BateriaInsuficienteException;
 
 public abstract class vehiculoElectrico extends Bicicleta {
-    private int bateria = 100;
+    private Integer bateria = 100;
     private boolean pendienteDeRecarga = false;
 
     protected vehiculoElectrico(String codigo, double tarifaPorMinuto) {
@@ -31,7 +31,7 @@ public abstract class vehiculoElectrico extends Bicicleta {
         pendienteDeRecarga = false;
     }
 
-    public int getBateria() { return bateria; }
+    public Integer getBateria() { return bateria; }
     public boolean estaPendienteDeRecarga() { return pendienteDeRecarga; }
     protected void marcarPendienteDeRecarga() { pendienteDeRecarga = true; }
 }

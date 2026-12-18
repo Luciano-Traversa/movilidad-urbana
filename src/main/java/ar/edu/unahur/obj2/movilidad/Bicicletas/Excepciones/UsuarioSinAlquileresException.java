@@ -1,8 +1,8 @@
-package ar.edu.unahur.obj2.movilidad.Bicicletas.Usuario;
+package ar.edu.unahur.obj2.movilidad.Bicicletas.Excepciones;
 
-/**
- * UsuarioSinAlquileresException
- */
-public class UsuarioSinAlquileresException {
 
+public class UsuarioSinAlquileresException extends RuntimeException {
+    public UsuarioSinAlquileresException(String message) {
+        super(message);
+    }
 }

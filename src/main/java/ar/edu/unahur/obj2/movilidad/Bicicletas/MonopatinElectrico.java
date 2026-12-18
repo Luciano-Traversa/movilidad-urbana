@@ -6,8 +6,8 @@ public class MonopatinElectrico extends vehiculoElectrico {
         super(codigo, tarifaPorMinuto);
     }
     @Override protected String prefijo() { return "MON"; }
-    @Override protected int consumoPorMinuto() { return 2; }
-    @Override protected int minutosFacturables(int minutos) { return Math.max(10, minutos); }
+    @Override protected Integer consumoPorMinuto() { return 2; }
+    @Override protected Integer minutosFacturables(Integer minutos) { return Math.max(10, minutos); }
 
     @Override
     protected void despuesDeAlquilar() {

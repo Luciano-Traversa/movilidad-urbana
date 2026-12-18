@@ -10,10 +10,10 @@ public abstract class vehiculoElectrico extends Bicicleta {
         super(codigo, tarifaPorMinuto);
     }
 
-    protected abstract int consumoPorMinuto();
+    protected abstract Integer consumoPorMinuto();
 
     @Override
-    protected void validarAlquiler(int minutos) {
+    protected void validarAlquiler(Integer minutos) {
         
         if (bateria < consumoPorMinuto() * minutos) {
             throw new BateriaInsuficienteException(
@@ -22,7 +22,7 @@ public abstract class vehiculoElectrico extends Bicicleta {
     }
 
     @Override
-    protected void consumirRecursos(int minutos) {
+    protected void consumirRecursos(Integer minutos) {
         bateria -= consumoPorMinuto() * minutos;     
     }
 

@@ -1,7 +1,10 @@
 package ar.edu.unahur.obj2.movilidad.Bicicletas;
 
+import ar.edu.unahur.obj2.movilidad.Bicicletas.Alquiler.Alquiler;
 import ar.edu.unahur.obj2.movilidad.Bicicletas.Excepciones.MinutosInvalidosException;
 import ar.edu.unahur.obj2.movilidad.Bicicletas.Excepciones.TarifaNegativaException;
+import ar.edu.unahur.obj2.movilidad.Bicicletas.MediosDePago.MedioDePago;
+import ar.edu.unahur.obj2.movilidad.Bicicletas.Usuario.Usuario;
 
 public abstract class Bicicleta {
     private final String codigo;
@@ -31,8 +34,8 @@ public abstract class Bicicleta {
         validarAlquiler(minutos);
 
         
-        double base = tarifaPorMinuto * minutosFacturables(minutos) + cargoFijo();
-        double total = medio.ajustar(usuario.aplicarDescuentoDelPlan(base));
+        Double base = tarifaPorMinuto * minutosFacturables(minutos) + cargoFijo();
+        Double total = medio.abono(usuario.aplicarDescuentoDelPlan(base));
 
         consumirRecursos(minutos);
         cantidadAlquileres++;
@@ -48,11 +51,12 @@ public abstract class Bicicleta {
     protected abstract String prefijo();
 
     
-    protected void validarAlquiler(int minutos) { }
-    protected int minutosFacturables(int minutos) { return minutos; }
-    protected double cargoFijo() { return 0; }
-    protected void consumirRecursos(int minutos) { }
+    protected void validarAlquiler(Integer minutos) { }
+    protected Integer minutosFacturables(Integer minutos) { return minutos; }
+    protected Double cargoFijo() { return 0.0; }
+    protected void consumirRecursos(Integer minutos) { }
     protected void despuesDeAlquilar() { }
+
 }
 
 

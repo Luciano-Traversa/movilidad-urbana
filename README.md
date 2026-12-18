@@ -9,9 +9,9 @@
 
 > Borrar los datos de ejemplo y poner los datos reales
 
-* **APELLIDO, NOMBRE**: BERDICHEVSKY, CECILIA
-* **COMISIÓN**:
-* **DNI**:
+* **APELLIDO, NOMBRE**: TRAVERSA, LUCIANO
+* **COMISIÓN**: 3
+* **DNI**: 45542302
 
 > * Cecilia Berdichevsky, matemática y contadora, es considerada la primera programadora argentina: trabajó con Clementina, la primera computadora científica del país, instalada en la UBA.
 
